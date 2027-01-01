@@ -48,3 +48,5 @@ html,body{overflow-x:clip!important}
 
 @media(min-width:861px){#sede .gph{justify-content:flex-start}}
 #sede .sh h2{max-width:10.6em}@media(min-width:861px){#sede .di{align-self:flex-start}}
+
+.cats button.cqc{background:#FFF7D1;border:2.5px dashed #C79A00}
